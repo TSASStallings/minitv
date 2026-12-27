@@ -60,6 +60,34 @@ The TV works with 2.4 GHz Wi-Fi, which most home routers have. To remove your Wi
 | "No episodes found" | Turn it off, push the memory card in until it clicks, and turn it on |
 | The dial doesn't reach full volume, or won't turn all the way down | **Setup**, **More**, **Dial**, with the TV plugged in |
 
+## Replacement parts
+
+The case is 3D printed, and the files are in the [parts](parts) folder. You're welcome to print them for your TV. Click a file to look at it in 3D, or use its download button. Left and right are as you face the screen.
+
+| Part | File | One TV needs |
+|---|---|---|
+| Front, with the screen frame and speaker holes | [front-panel.stl](parts/front-panel.stl) | 1 |
+| Middle | [shell.stl](parts/shell.stl) | 1 |
+| Back | [back.stl](parts/back.stl) | 1 |
+| Front legs, the longer pair | [leg-front-left.stl](parts/leg-front-left.stl), [leg-front-right.stl](parts/leg-front-right.stl) | 1 of each |
+| Back legs | [leg-back-left.stl](parts/leg-back-left.stl), [leg-back-right.stl](parts/leg-back-right.stl) | 1 of each |
+| Spacers under the circuit board's screws | [board-spacer.stl](parts/board-spacer.stl) | 2 |
+| Pins at the board's other end | [board-pin.stl](parts/board-pin.stl) | 2 |
+| Spacer under the speaker's screw | [speaker-spacer.stl](parts/speaker-spacer.stl) | 1 |
+
+**Printing:** the files are in millimeters and already the right way up. The originals are PLA with a 0.4 mm nozzle, 0.2 mm layers and 15% infill. The back prints without supports.
+
+**Screws:** the parts are held with M2 screws in small brass inserts that are pressed in with a soldering iron. Most holes take inserts 2 mm long; the two for the amplifier, inside the back, take 4 mm ones. A new part needs new inserts.
+
+| Joint | Screws |
+|---|---|
+| Middle to front | 4, M2 x 6 |
+| Back to middle | 4, M2 x 6 |
+| Front legs | 2, M2 x 6 |
+| Back legs | 2, M2 x 8, from inside the back |
+
+**Before you open the TV**, unplug it and click the dial off. The rechargeable battery sits inside the back, wired to the rest, so lift the back off gently. Never pierce, bend or heat the battery, and don't press inserts into a back that has the battery in it.
+
 ## Credits
 
 Built on [ESP32-MiniTV-Player](https://github.com/DynaMight1124/ESP32-MiniTV-Player) by DynaMight1124. Lettering is [Archivo Narrow](https://github.com/Omnibus-Type/ArchivoNarrow) (SIL Open Font License).
