@@ -4,11 +4,11 @@ A tiny TV that shuffles its own shows. No internet is needed to watch.
 
 ## The dial
 
-| Dial | What happens |
+| Dial Location | What happens |
 |---|---|
-| Clicked off | Off, when it isn't plugged in |
-| Turned down, just past the click | The TV guide |
-| Turned up | Plays, and sets the volume |
+| Clicked off / 12 o'clock | Off, when it isn't plugged in |
+| Turned on / 12 to 3 o'clock | The TV guide |
+| Turned up / Past 3 o'clock | Plays, and sets the volume |
 
 When plugged in, the TV stays on even with the dial clicked off, but **the battery only charges with the dial clicked on**.
 
